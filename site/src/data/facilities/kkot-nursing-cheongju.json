@@ -1,0 +1,20 @@
+{
+  "slug": "kkot-nursing-cheongju",
+  "name": "꽃 요양원",
+  "region": "충북",
+  "district": "청주시",
+  "type": "요양원",
+  "address": "충북 청주시 흥덕구 1순환로 910",
+  "phone": "043-0123-4567",
+  "capacity": 45,
+  "established": "2019",
+  "thumbnail": "/images/facilities/placeholder.jpg",
+  "gallery": [],
+  "director": {
+    "name": "강꽃님",
+    "title": "원장",
+    "photo": "/images/facilities/placeholder-person.jpg"
+  },
+  "features": ["꽃 정원 가꾸기", "신규 최신 시설", "1인실 위주", "효밀 식단 제공"],
+  "description": "청주 흥덕구의 꽃 요양원은 2019년 개원한 최신 시설로, 아름다운 꽃 정원과 함께 어르신의 일상에 생기를 불어넣습니다."
+}

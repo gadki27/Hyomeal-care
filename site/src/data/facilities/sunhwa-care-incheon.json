@@ -1,0 +1,20 @@
+{
+  "slug": "sunhwa-care-incheon",
+  "name": "순화 요양원",
+  "region": "인천",
+  "district": "남동구",
+  "type": "요양원",
+  "address": "인천시 남동구 구월로 78",
+  "phone": "032-3456-7890",
+  "capacity": 60,
+  "established": "2015",
+  "thumbnail": "/images/facilities/placeholder.jpg",
+  "gallery": [],
+  "director": {
+    "name": "이순화",
+    "title": "원장",
+    "photo": "/images/facilities/placeholder-person.jpg"
+  },
+  "features": ["소규모 가정형 운영", "원예치료", "인지재활 프로그램", "효밀 식단 제공"],
+  "description": "인천 남동구의 순화 요양원은 소규모 가정형 운영으로 어르신 한 분 한 분께 맞춤형 돌봄을 제공합니다."
+}

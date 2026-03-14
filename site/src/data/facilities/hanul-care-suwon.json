@@ -1,0 +1,20 @@
+{
+  "slug": "hanul-care-suwon",
+  "name": "하늘 요양원",
+  "region": "경기",
+  "district": "수원시",
+  "type": "요양원",
+  "address": "경기도 수원시 팔달구 효원로 321",
+  "phone": "031-7890-1234",
+  "capacity": 75,
+  "established": "2013",
+  "thumbnail": "/images/facilities/placeholder.jpg",
+  "gallery": [],
+  "director": {
+    "name": "윤하늘",
+    "title": "원장",
+    "photo": "/images/facilities/placeholder-person.jpg"
+  },
+  "features": ["넓은 옥상 정원", "반려동물 치료", "건강 식단 관리", "효밀 식단 제공"],
+  "description": "수원 팔달구의 하늘 요양원은 넓은 옥상 정원과 다양한 치유 프로그램으로 어르신의 몸과 마음을 함께 돌봅니다."
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "myunghwa-nursing-daegu",
+  "name": "명화 요양병원",
+  "region": "대구",
+  "district": "수성구",
+  "type": "요양병원",
+  "address": "대구시 수성구 달구벌대로 567",
+  "phone": "053-6789-0123",
+  "capacity": 100,
+  "established": "2006",
+  "thumbnail": "/images/facilities/placeholder.jpg",
+  "gallery": [],
+  "director": {
+    "name": "한명화",
+    "title": "원장",
+    "photo": "/images/facilities/placeholder-person.jpg"
+  },
+  "features": ["20년 운영 경험", "전문 재활팀", "치매 전문 케어", "효밀 식단 제공"],
+  "description": "대구 수성구의 명화 요양병원은 20년 가까운 운영 경험을 바탕으로 신뢰받는 전문 요양 서비스를 제공합니다."
+}

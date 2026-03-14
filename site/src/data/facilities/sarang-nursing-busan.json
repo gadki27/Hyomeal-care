@@ -1,0 +1,20 @@
+{
+  "slug": "sarang-nursing-busan",
+  "name": "사랑 요양병원",
+  "region": "부산",
+  "district": "해운대구",
+  "type": "요양병원",
+  "address": "부산시 해운대구 해운대로 456",
+  "phone": "051-2345-6789",
+  "capacity": 120,
+  "established": "2008",
+  "thumbnail": "/images/facilities/placeholder.jpg",
+  "gallery": [],
+  "director": {
+    "name": "박민철",
+    "title": "원장",
+    "photo": "/images/facilities/placeholder-person.jpg"
+  },
+  "features": ["전문 의료진 상주", "재활치료 프로그램", "바다 전망", "효밀 식단 제공"],
+  "description": "부산 해운대에 위치한 사랑 요양병원은 전문 의료진과 함께 어르신의 건강 회복과 삶의 질 향상을 위해 최선을 다합니다."
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "hamkke-nursing-gwangju",
+  "name": "함께 요양원",
+  "region": "광주",
+  "district": "북구",
+  "type": "요양원",
+  "address": "광주시 북구 용봉로 89",
+  "phone": "062-5678-9012",
+  "capacity": 55,
+  "established": "2017",
+  "thumbnail": "/images/facilities/placeholder.jpg",
+  "gallery": [],
+  "director": {
+    "name": "정함께",
+    "title": "원장",
+    "photo": "/images/facilities/placeholder-person.jpg"
+  },
+  "features": ["공동체 프로그램", "미술치료", "종교 활동 지원", "효밀 식단 제공"],
+  "description": "광주 북구의 함께 요양원은 서로 소통하고 나누는 공동체 문화를 중시하며, 어르신들이 외롭지 않은 노후를 보낼 수 있도록 돕습니다."
+}

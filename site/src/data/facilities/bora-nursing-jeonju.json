@@ -1,0 +1,20 @@
+{
+  "slug": "bora-nursing-jeonju",
+  "name": "보라 요양원",
+  "region": "전북",
+  "district": "전주시",
+  "type": "요양원",
+  "address": "전북 전주시 완산구 서학로 45",
+  "phone": "063-8901-2345",
+  "capacity": 50,
+  "established": "2018",
+  "thumbnail": "/images/facilities/placeholder.jpg",
+  "gallery": [],
+  "director": {
+    "name": "송보라",
+    "title": "원장",
+    "photo": "/images/facilities/placeholder-person.jpg"
+  },
+  "features": ["한옥 스타일 건물", "전통 문화 프로그램", "발효식품 식단", "효밀 식단 제공"],
+  "description": "전주 한옥마을 인근에 위치한 보라 요양원은 전통 문화와 어우러진 따뜻한 케어로 어르신의 정서적 안정을 돕습니다."
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "nanum-care-changwon",
+  "name": "나눔 요양원",
+  "region": "경남",
+  "district": "창원시",
+  "type": "요양원",
+  "address": "경남 창원시 의창구 원이대로 678",
+  "phone": "055-9012-3456",
+  "capacity": 65,
+  "established": "2014",
+  "thumbnail": "/images/facilities/placeholder.jpg",
+  "gallery": [],
+  "director": {
+    "name": "조나눔",
+    "title": "원장",
+    "photo": "/images/facilities/placeholder-person.jpg"
+  },
+  "features": ["지역 봉사 연계", "걷기 운동 프로그램", "가족 소통 공간", "효밀 식단 제공"],
+  "description": "창원 의창구의 나눔 요양원은 지역 사회와 함께 어르신 돌봄을 실천하며, 가족과의 소통을 중요시합니다."
+}

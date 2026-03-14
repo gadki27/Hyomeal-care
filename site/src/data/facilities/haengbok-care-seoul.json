@@ -1,0 +1,20 @@
+{
+  "slug": "haengbok-care-seoul",
+  "name": "행복케어 요양원",
+  "region": "서울",
+  "district": "강동구",
+  "type": "요양원",
+  "address": "서울시 강동구 천호대로 123",
+  "phone": "02-1234-5678",
+  "capacity": 80,
+  "established": "2010",
+  "thumbnail": "/images/facilities/placeholder.jpg",
+  "gallery": [],
+  "director": {
+    "name": "김정숙",
+    "title": "원장",
+    "photo": "/images/facilities/placeholder-person.jpg"
+  },
+  "features": ["개인실 운영", "물리치료실 완비", "정원 산책로", "효밀 식단 제공"],
+  "description": "서울 강동구에 위치한 행복케어 요양원은 어르신들이 편안하고 따뜻한 환경에서 생활할 수 있도록 가족 같은 돌봄을 제공합니다."
+}
